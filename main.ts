@@ -157,10 +157,3 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-//Fecha atuomatica
-const spanYear = document.querySelector<HTMLSpanElement>('#year');
-const yearActual = new Date().getFullYear();
-
-if(spanYear) {
-    spanYear.textContent = String(yearActual);
-};
