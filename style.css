@@ -24,7 +24,7 @@ body {
 .topbar {
     background-color: #ffffff;
     padding: 6px 6%;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid #f3f8ff;
 }
 
 .topbar-nav {
@@ -57,7 +57,7 @@ body {
 .header.header--scrolled {
     padding: 8px 6%;
     box-shadow: 0 8px 24px rgba(0, 47, 83, 0.08);
-    border-bottom-color: #e2e8f0;
+    border-bottom-color: #f3f8ff;
 }
 
 
@@ -183,7 +183,7 @@ body {
 .mockup-accion {
     padding: 70px 6%;
     background-color: #ffffff;
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid #f3f8ff;
 }
 
 .mockup-contenedor {
@@ -771,8 +771,7 @@ body {
 
 .seccion-gris {
     background-color: #ffffff;
-    border-top: 1px solid #e2e8f0;
-    border-bottom: 1px solid #e2e8f0;
+    border-top: 1px solid #f3f8ff;
 }
 
 .contenedor-centrado {
@@ -1065,7 +1064,7 @@ body {
 .seccion-cierre {
     padding: 80px 6%;
     text-align: center;
-    background: linear-gradient(135deg, #ffffff 0%, #f0faff 110%);
+    background: #ffffff;
     color: #000000;
 }
 
